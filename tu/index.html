@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="vi" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; media-src 'self' blob:; connect-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+  <meta name="referrer" content="no-referrer">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="description" content="Từ vựng TOEIC theo chủ đề, học bằng thẻ và ôn ngắt quãng · TOEIC vocabulary by topic with spaced review">
+  <meta name="theme-color" content="#0b0e15">
+  <title>Từ vựng TOEIC · English Room</title>
+  <link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
+  <script src="boot.js"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&family=Noto+Sans:wght@400;500;600&display=swap">
+  <link rel="stylesheet" href="tu.css?v=1">
+</head>
+<body>
+  <header class="bar">
+    <div class="bar-inner">
+      <a class="brand" href="#/"><span class="logo" aria-hidden="true">T</span><span>Từ vựng TOEIC</span></a>
+      <nav class="nav" aria-label="Menu">
+        <a href="#/" data-nav="home"><span class="nav-i" aria-hidden="true">🗂️</span><span class="nav-t">Chủ đề</span></a>
+        <a href="#/review" data-nav="review"><span class="nav-i" aria-hidden="true">🔁</span><span class="nav-t">Ôn tập</span><span class="badge" id="due-badge" hidden></span></a>
+        <a href="#/book" data-nav="book"><span class="nav-i" aria-hidden="true">📒</span><span class="nav-t">Sổ tay</span></a>
+        <a href="#/search" data-nav="search"><span class="nav-i" aria-hidden="true">🔎</span><span class="nav-t">Tìm</span></a>
+        <a href="#/settings" data-nav="settings"><span class="nav-i" aria-hidden="true">⚙️</span><span class="nav-t">Cài đặt</span></a>
+      </nav>
+      <a class="tool" href="../" title="Về English Room" aria-label="Về English Room">📘</a>
+      <button class="tool" id="t-accent" type="button" title="Đổi giọng US / UK" aria-label="Đổi giọng US / UK">US</button>
+      <button class="tool" id="t-theme" type="button" title="Sáng / tối" aria-label="Sáng / tối">🌓</button>
+    </div>
+  </header>
+  <main id="app" class="app" aria-live="polite"><p class="loading">Đang mở…</p></main>
+  <noscript><p class="loading">Trang này cần bật JavaScript.</p></noscript>
+  <script src="core.js?v=1"></script>
+  <script src="app.js?v=1"></script>
+</body>
+</html>

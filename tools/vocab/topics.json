@@ -1,0 +1,176 @@
+{
+ "note": "Bảng phân loại chủ đề cho tu/. Mỗi từ trong source.json phải xuất hiện đúng một lần. Viết 'từ|emoji' để gắn emoji. build.mjs báo lỗi nếu thiếu hoặc thừa từ.",
+ "merge": {
+  "apply (for)": "apply for",
+  "accuse": "accuse (of)",
+  "record": "record (v.)"
+ },
+ "alt": {
+  "apologise": ["apologize"],
+  "recognise": ["recognize"],
+  "driving licence": ["driving license", "driver's license", "drivers license"],
+  "jewellery": ["jewelry"],
+  "do sb a favour": ["do sb a favor"],
+  "enroll": ["enrol"],
+  "sanitize": ["sanitise"],
+  "check-up": ["checkup"],
+  "appetizer": ["appetiser"],
+  "queue": ["line"],
+  "crosswalk": ["zebra crossing"],
+  "hood": ["bonnet"],
+  "pitcher": ["jug"],
+  "check": ["bill"],
+  "preventative": ["preventive"]
+ },
+ "groups": [
+  { "id": "context", "title": "Chủ đề TOEIC", "desc": "Từ vựng theo bối cảnh hay gặp trong đề: công sở, mua sắm, du lịch…" },
+  { "id": "skill", "title": "Theo chức năng", "desc": "Tính từ, động từ, cụm động từ, cảm xúc… hay gặp ở Part 5–7" }
+ ],
+ "topics": [
+  {
+   "id": "office", "group": "context", "emoji": "🏢",
+   "title": "Văn phòng & công việc", "desc": "Hồ sơ, hạn chót, quy trình, thiết bị văn phòng",
+   "words": ["clipboard|📋", "drawer|🗄️", "equipment|🖨️", "technician|🔧", "adjust|🔧", "incompatible|💻",
+    "submit|📤", "review|🔍", "deadline|⏰", "workload|📚", "procedure|📑", "routine|🔁",
+    "concentrate|🎯", "interrupt|✋", "extension|☎️", "reply|↩️", "cancel|❌", "consult|💬",
+    "advice|💬", "information|ℹ️", "suggestion|💡", "decision|✅", "solution|💡", "translate|🌐",
+    "retrieve|📂", "record (n.)|📁", "record (v.)|🎙️", "permit (n.)|🪪", "permit (v.)|👍"]
+  },
+  {
+   "id": "hr", "group": "context", "emoji": "👔",
+   "title": "Nhân sự & tuyển dụng", "desc": "Ứng tuyển, lương, thăng tiến, nghỉ việc",
+   "words": ["vacancy|📢", "applicant|🙋", "application|📄", "apply for|📝", "recruit|🤝", "employ|🧑‍💼",
+    "internship|🎓", "enroll|📝", "ability|💪", "fluent|🗣️", "ambition|🚀", "senior|🧑‍💼",
+    "supervise|👀", "salary|💵", "payroll|💵", "well-paid|💰", "part-time|⏱️", "resign|🚪",
+    "be fired|🔥", "termination|📄", "retire|👴", "unemployment|📉"]
+  },
+  {
+   "id": "business", "group": "context", "emoji": "📈",
+   "title": "Kinh doanh & thị trường", "desc": "Công ty, đối thủ, khảo sát, tăng giảm",
+   "words": ["owner|🧑‍💼", "branch|🏢", "expand|📈", "competitor|🥊", "consumer|👥", "demand|📊",
+    "increase|📈", "plunge|📉", "yield|🌾", "economist|📊", "survey (n.)|📋", "survey (v.)|📋",
+    "brochure|📄", "advantage|➕", "shortcoming|➖", "suspend|⏸️", "relationship|🤝", "shake hands|🤝",
+    "jump on the bandwagon|🚌"]
+  },
+  {
+   "id": "finance", "group": "context", "emoji": "💰",
+   "title": "Tài chính & ngân hàng", "desc": "Gửi, rút, hoá đơn, chi phí, bảo hiểm",
+   "words": ["deposit|🏦", "withdraw|🏧", "teller|🏦", "balance|⚖️", "transfer|🔁", "invoice|🧾",
+    "expense|💸", "reimburse|💵", "accountant|🧮", "insurance|🛡️", "investment|📈", "financially|💰",
+    "afford|💸", "lend|🤝", "borrow|🤲", "wallet|👛", "lottery|🎰", "gamble|🎲"]
+  },
+  {
+   "id": "shopping", "group": "context", "emoji": "🛍️",
+   "title": "Mua sắm & bán lẻ", "desc": "Cửa hàng, thanh toán, đổi trả, bảo hành",
+   "words": ["retailer|🏪", "outlet|🏬", "boutique|👗", "merchandise|🛍️", "restock|📦", "aisle|🛒",
+    "browse|👀", "garment|👕", "attire|👔", "jewellery|💍", "necklace|📿", "queue|🧍",
+    "checkout line|🧾", "cashier|💳", "receipt|🧾", "declined|💳", "overcharge|💸", "refund (n.)|💸",
+    "refund (v.)|💸", "defective|⚠️", "warranty|📜", "subscription|📰"]
+  },
+  {
+   "id": "logistics", "group": "context", "emoji": "📦",
+   "title": "Kho vận & giao hàng", "desc": "Lô hàng, tồn kho, nhà cung cấp, bến cảng",
+   "words": ["shipment|🚢", "supplier|🏭", "inventory|📋", "forklift|🏗️", "cart|🛒", "load|🚚",
+    "be stacked|📦", "dock|⚓", "postage|📮", "damaged|💔"]
+  },
+  {
+   "id": "dining", "group": "context", "emoji": "🍽️",
+   "title": "Nhà hàng & khách sạn", "desc": "Đặt chỗ, gọi món, thanh toán, lễ tân",
+   "words": ["reservation|📅", "bistro|☕", "appetizer|🥗", "beverage|🥤", "refreshments|🍪", "vegetarian|🥦",
+    "salty|🧂", "recipe|📖", "tray|🍽️", "pitcher|🫗", "spill|☕", "check|🧾",
+    "tip|💵", "complimentary|🎁", "front desk|🛎️", "concierge|🛎️", "pillow|🛏️"]
+  },
+  {
+   "id": "travel", "group": "context", "emoji": "✈️",
+   "title": "Du lịch & sân bay", "desc": "Thẻ lên máy bay, hành lý, chuyến tham quan",
+   "words": ["luggage|🧳", "boarding pass|🎫", "overhead bin|🧳", "flight attendant|🧑‍✈️", "disembark|🚢", "baggage claim|🛄",
+    "immigration|🛂", "upgrade|⬆️", "excursion|🚌", "guidebook|📖", "en route|🧭", "rough|🌊"]
+  },
+  {
+   "id": "transport", "group": "context", "emoji": "🚦",
+   "title": "Giao thông & đi lại", "desc": "Đường phố, xe cộ, vé, đi làm hằng ngày",
+   "words": ["commute|🚆", "fare|🎫", "validate|🎫", "conductor|🚆", "depot|🚏", "traffic|🚦",
+    "crosswalk|🚸", "pedestrian|🚶", "speed limit|🚸", "overtake|🏎️", "collision|💥", "hood|🚗",
+    "service (a car)|🔧", "driving licence|🪪", "helmet|⛑️", "give sb a lift|🚗"]
+  },
+  {
+   "id": "health", "group": "context", "emoji": "🏥",
+   "title": "Sức khoẻ & y tế", "desc": "Bác sĩ, thuốc, khám bệnh, cấp cứu",
+   "words": ["physician|🩺", "pharmacist|💊", "prescription|📝", "medication|💊", "check-up|🩺", "unwell|🤒",
+    "injure|🤕", "injured|🤕", "emergency|🚑", "sting|🐝", "sanitize|🧴", "on a diet|🥗"]
+  },
+  {
+   "id": "housing", "group": "context", "emoji": "🏠",
+   "title": "Nhà ở, toà nhà & môi trường", "desc": "Thuê nhà, nội thất, công trình, ô nhiễm",
+   "words": ["lease|📃", "landlord|🔑", "tenant|🔑", "mortgage|🏠", "furniture|🛋️", "be arranged|🪑",
+    "curtain|🪟", "vase|🏺", "ceiling|🏠", "ladder|🪜", "climb the stairs|🪜", "lean against|🚲",
+    "electricity|⚡", "architect|👷", "skyscraper|🏙️", "restore|🏛️", "surrounded by|🌳", "peaceful|🕊️",
+    "pollution|🏭", "polluted|🏭", "surround|🌳"]
+  },
+  {
+   "id": "events", "group": "context", "emoji": "🎤",
+   "title": "Sự kiện, văn hoá & khoa học", "desc": "Hội nghị, buổi diễn, ngày lễ, giải đấu",
+   "words": ["event planner|🗓️", "invite|✉️", "podium|🎤", "be lined up in rows|🪑", "turnout|👥", "sold out|🎟️",
+    "recital|🎻", "tournament|🏆", "anniversary|🎉", "public holiday|🎌", "autograph|✍️", "replica|🗿",
+    "theory|🔬", "relativity|🔬"]
+  },
+  {
+   "id": "service", "group": "context", "emoji": "📞",
+   "title": "Chăm sóc khách hàng", "desc": "Phàn nàn, xin lỗi, giải quyết, đền bù",
+   "words": ["customer|🙋", "complain|😤", "fault|⚠️", "inconvenience|😣", "apologise|🙏", "resolve|✅",
+    "replacement|🔁", "compensation|🎁", "satisfied|😊", "courteous|🙇", "impolite|🙅", "urgent|🚨",
+    "at your earliest convenience|✉️", "bother|😩", "disturb|🔕", "do sb a favour|🤝"]
+  },
+  {
+   "id": "news", "group": "context", "emoji": "📰",
+   "title": "Tin tức & sự cố", "desc": "Tội phạm, tai nạn, bầu cử, thiên tai",
+   "words": ["election|🗳️", "explosion|💥", "collapse|💥", "drought|🏜️", "rescue|🛟", "mystery|🕵️",
+    "thief|🦹", "burglar|🦹", "shoplifter|🛍️", "robbery|💰", "violence|👊", "chase|🏃",
+    "escape|🏃", "arrest|🚔", "accuse (of)|👉", "innocent|⚖️", "release|🔓", "orphan|🧒"]
+  },
+  {
+   "id": "describe", "group": "skill", "emoji": "✨",
+   "title": "Tính từ & trạng từ Part 5–6", "desc": "Bắt buộc, kỹ lưỡng, tạm thời, không thể thiếu…",
+   "words": ["temporary|⏳", "permanent|♾️", "permanently|♾️", "mandatory|❗", "applicable|✔️", "insufficient|📉",
+    "indispensable|🔑", "restrictive|🚧", "thorough|🔍", "reliable|🤝", "decisive|⚡", "prestigious|🏅",
+    "renowned|⭐", "preventative|🛡️", "complicated|🧩", "enormous|🐘", "obliged|📌", "willing|🙋",
+    "unexpectedly|❗", "patiently|⏳", "selfishly|🙄"]
+  },
+  {
+   "id": "time", "group": "skill", "emoji": "⏱️",
+   "title": "Thời gian, con số & từ nối", "desc": "Hằng năm, cách ngày, một tá… và in case, provided",
+   "words": ["annually|📅", "semiannual|📅", "weeklong|📅", "every other day|📆", "frequent|🔁", "midday|🕛",
+    "half past|🕣", "a quarter|🕒", "a dozen|🥚", "century|💯", "in case|☂️", "provided|🤝"]
+  },
+  {
+   "id": "verbs", "group": "skill", "emoji": "⚡",
+   "title": "Động từ thông dụng", "desc": "Thuyết phục, phủ nhận, cho rằng, nhận ra…",
+   "words": ["improve|📈", "persuade|🗣️", "convince|🗣️", "manage to|💪", "admit|🙋", "deny|🙅",
+    "claim|📢", "pretend|🎭", "blame|👉", "attribute … to|🔗", "threaten|⚠️", "warn|⚠️",
+    "deserve|🏅", "tend (to)|📊", "fancy (doing)|😋", "wonder|🤔", "recognise|👀", "glance|👀",
+    "stare|👁️", "face|🧍", "pronounce|🗣️", "invent|💡", "disappear|🫥", "shrink|📉", "divide|➗"]
+  },
+  {
+   "id": "phrasal", "group": "skill", "emoji": "🔗",
+   "title": "Cụm động từ", "desc": "Put off, call off, set off, look forward to…",
+   "words": ["put off|⏩", "call off|❌", "set off|🚶", "see off|👋", "take off|🛫", "break down|🚗",
+    "find out|🔍", "go on|▶️", "turn down|🔉", "let down|😞", "calm down|😌", "cut down on|✂️",
+    "keep up with|🏃", "get by|🪙", "get away with|🏃", "throw away|🗑️", "knock over|🫙", "try on|👕",
+    "put on weight|⚖️", "look forward to|🤩", "rely on|🤝", "involved in|🧩"]
+  },
+  {
+   "id": "emotions", "group": "skill", "emoji": "😊",
+   "title": "Cảm xúc (-ed / -ing)", "desc": "Disappointed hay disappointing? Ôn cặp hay bẫy ở Part 5",
+   "words": ["disappointed|😞", "embarrassed|😳", "amazed|😲", "annoyed|😠", "impressed|🤩", "relieved|😌",
+    "anxious|😟", "furious|😡", "exhausting|😩", "depressing|😔", "terrifying|😱", "disgusting|🤢",
+    "confusing|😵", "frustrating|😤", "regret|😔"]
+  },
+  {
+   "id": "personality", "group": "skill", "emoji": "🧑",
+   "title": "Tính cách & thái độ", "desc": "Hào phóng, kiên nhẫn, quyết tâm, nhiệt tình",
+   "words": ["enthusiastic|🙌", "keen|😍", "determined|💪", "generous|🎁", "tolerant|🤗", "patience|⏳",
+    "attitude|🙂", "intention|🎯", "talkative|🗣️", "secretive|🤫", "childish|👶", "coward|🐔",
+    "pessimist|🌧️"]
+  }
+ ]
+}

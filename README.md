@@ -15,10 +15,44 @@ vault/                            bài học, ảnh, audio đã mã hoá AES-GCM
 assets/img/favicon.svg            biểu tượng trang
 tools/vault.mjs                   mã hoá một thư mục nguồn vào vault/
 tools/unvault.mjs                 giải mã vault/ ra thư mục nguồn
+tu/                               trang Từ vựng TOEIC theo chủ đề (công khai, không mã hoá)
+tools/vocab/                      script tạo tu/data/words.json từ các khối "vocab" của bài học
 .claude/skills/english-room/      skill Claude Code: lên kế hoạch, soạn, test, phát hành bài học
 ```
 
 Mật khẩu vault là `english`; `study.js` tự mở khoá nên người học không phải nhập.
+
+## Từ vựng TOEIC theo chủ đề (`tu/`)
+
+**https://hailc2407.github.io/StudyToeic/tu/** (nút 📒 trên thanh trên cùng của English Room)
+
+Học kiểu flashcard và ôn ngắt quãng, theo mẫu trang từ vựng của Deutsch Room:
+
+- 354 từ lấy từ các khối `vocab` của 18 bài (TOEIC l01–l07, Grammar g01–g11). Từ trùng giữa các bài
+  được gộp làm một và giữ mọi câu ví dụ. Chỉ lấy phần chữ; ảnh của sách vẫn nằm trong vault.
+- 20 chủ đề, chia hai nhóm. **Chủ đề TOEIC**: văn phòng, nhân sự, kinh doanh, tài chính, mua sắm, kho vận,
+  nhà hàng – khách sạn, du lịch, giao thông, y tế, nhà ở, sự kiện, chăm sóc khách hàng, tin tức.
+  **Theo chức năng**: tính từ và trạng từ Part 5–6, thời gian và từ nối, động từ, cụm động từ,
+  cảm xúc -ed/-ing, tính cách. Mỗi chủ đề chia thành các bài tối đa 8 từ.
+- Mỗi bài gồm thẻ từ (IPA, nghĩa, từ đồng nghĩa ≈ để luyện paraphrase, câu ví dụ, giọng US/UK), sau đó là
+  bài tập: chọn nghĩa, nghe rồi chọn từ, ghép cặp, điền từ vào câu kiểu Part 5, chọn từ tiếng Anh, gõ từ.
+- Ôn ngắt quãng 5 cấp: 10 phút → 1 → 3 → 7 → 15 ngày, rồi 30 ngày. Trả lời sai thì lùi 2 cấp.
+  Có sổ tay (từ theo cấp, từ khó, từ đánh dấu ★), tìm kiếm (lọc theo Part 1–7 hoặc Grammar),
+  sao lưu/khôi phục tiến độ. Tiến độ lưu trong `localStorage` (khoá `toeic.tu.*`).
+
+Cập nhật từ vựng sau khi thêm bài mới, hoặc đổi chủ đề của một từ:
+
+```bash
+VAULT_PASSWORD=english node tools/unvault.mjs vault /tmp/vsrc
+node tools/vocab/extract.mjs /tmp/vsrc      # → tools/vocab/source.json
+# sửa tools/vocab/topics.json: mỗi từ phải nằm trong đúng một chủ đề ("từ|emoji")
+node tools/vocab/build.mjs                  # → tu/data/words.json (báo lỗi nếu thiếu hoặc thừa từ)
+```
+
+Muốn thêm từ không có trong bài học thì ghi vào `tools/vocab/extra.json`. File này dùng cùng định dạng
+với `source.json`, đặt `"lesson": "extra"`, và `extract.mjs` không ghi đè nó. Sau đó xếp chủ đề cho từ
+trong `topics.json` rồi chạy lại `build.mjs`. Ví dụ một mục:
+`{"lesson":"extra","lessonTitle":"Bổ sung","block":"","word":"agenda","ipa":"/əˈdʒendə/","pos":"n.","vi":"chương trình họp","ex":"Please send me the <b>agenda</b>.","say":""}`
 
 ## Soạn hoặc sửa bài
 
