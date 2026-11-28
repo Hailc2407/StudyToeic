@@ -273,3 +273,13 @@ h1, h2, h3 { font-family: var(--display); line-height: 1.25; margin: 0; }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
 }
+
+/* ---------- Sync panel ---------- */
+.sync-box { padding: 14px 16px; border: 1px solid var(--border); border-radius: 14px; background: var(--surface); }
+.sync-box h3 { margin: 0 0 6px; }
+.sync-steps { margin: 8px 0 12px 20px; padding: 0; display: grid; gap: 4px; }
+.sync-row { display: flex; gap: 8px; flex-wrap: wrap; margin: 8px 0; }
+.sync-input { flex: 1 1 220px; min-width: 0; padding: 10px 12px; border: 2px solid var(--border); border-radius: 10px; background: var(--bg); color: var(--text); font: inherit; }
+.sync-input:focus { outline: none; border-color: var(--accent); }
+.sync-status { font-weight: 600; margin: 8px 0; }
+.sync-status.bad { color: var(--bad); }
