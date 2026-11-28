@@ -39,6 +39,11 @@ Học kiểu flashcard và ôn ngắt quãng, theo mẫu trang từ vựng của
 - Ôn ngắt quãng 5 cấp: 10 phút → 1 → 3 → 7 → 15 ngày, rồi 30 ngày. Trả lời sai thì lùi 2 cấp.
   Có sổ tay (từ theo cấp, từ khó, từ đánh dấu ★), tìm kiếm (lọc theo Part 1–7 hoặc Grammar),
   sao lưu/khôi phục tiến độ. Tiến độ lưu trong `localStorage` (khoá `toeic.tu.*`).
+- Đồng bộ giữa các thiết bị (Cài đặt → ☁️): dán một GitHub token chỉ có quyền `gist`, tiến độ được lưu trong
+  một gist bí mật `english-room-sync.json` của chính người học (`tu/sync.js`). Mỗi người một gist riêng.
+  Hai máy cùng sửa thì tự gộp. Giọng đọc, tốc độ và sáng/tối để riêng từng máy.
+
+Người cùng làm và AI trợ lý: đọc [AGENTS.md](AGENTS.md) trước khi sửa.
 
 Cập nhật từ vựng sau khi thêm bài mới, hoặc đổi chủ đề của một từ:
 

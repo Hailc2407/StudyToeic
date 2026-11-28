@@ -5,7 +5,8 @@
    ========================================================================== */
 (() => {
   "use strict";
-  const { $, h, btn, shuffle, rich, fold, check, toast, store, today, Speech, sayBtns } = window.TU;
+  const TU = window.TU;
+  const { $, h, btn, shuffle, rich, fold, check, toast, store, today, Speech, sayBtns } = TU;
 
   const MIN = 60000, DAY = 86400000;
   const INTERVAL = { 1: 10 * MIN, 2: DAY, 3: 3 * DAY, 4: 7 * DAY, 5: 15 * DAY };
@@ -660,8 +661,9 @@
         h("label", {}, h("span", {}, "Giọng cụ thể"), voiceSel),
         h("label", {}, h("span", {}, "Tốc độ đọc"), rate),
         h("p", { class: "small muted" }, "Giọng đọc lấy từ trình duyệt và hệ điều hành. Đề TOEIC có cả giọng Mỹ, Anh, Úc, Canada, nên thỉnh thoảng hãy đổi giọng để quen tai. Nếu không có giọng UK: trên iPhone vào Cài đặt → Trợ năng → Nội dung được đọc → Giọng nói; trên Windows vào Settings → Time & language → Speech."),
+        TU.Sync ? TU.Sync.panel() : null,
         h("h3", {}, "Sao lưu tiến độ"),
-        h("p", { class: "small muted" }, "Tiến độ chỉ lưu trên trình duyệt này. Hãy tải file sao lưu nếu muốn chuyển sang máy khác."),
+        h("p", { class: "small muted" }, "Nếu chưa bật đồng bộ, tiến độ chỉ nằm trên trình duyệt này. File sao lưu giúp bạn giữ một bản riêng hoặc chuyển máy."),
         h("div", { class: "actions" },
           btn("⬇ Tải file sao lưu", () => {
             const obj = {};
@@ -732,6 +734,15 @@
     Speech.say("Good morning");
   });
   setAccent(Speech.accent);
+  /* Another device changed the progress: reload it, and redraw unless a lesson is running. */
+  document.addEventListener("tu-sync", () => {
+    prog = store.get("tu.prog", {});
+    done = store.get("tu.done", {});
+    log = store.get("tu.log", {});
+    Object.assign(settings, store.get("tu.set", {}));
+    refreshBadge();
+    if (D && !document.querySelector(".tu-stage")) route();
+  });
   window.addEventListener("hashchange", route);
   route();
 })();
